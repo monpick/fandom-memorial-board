@@ -1,0 +1,7 @@
+# 최애 기념관 — 비공식 팬 프로젝트 (개인 무료 서비스)
+# 공유 링크(#s=...)는 해시 조각이라 크롤러에 전송되지 않습니다. 검색에는 이 페이지 하나만 노출됩니다.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://monpick.github.io/fandom-memorial-board/sitemap.xml
