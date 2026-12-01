@@ -4141,7 +4141,10 @@ html[data-theme="cherry"] .toast { background: #2b1620; color: #fff; }
     card.appendChild(top);
     card.appendChild(row);
     card.appendChild(actions);
-    card.addEventListener('click', function () { openArtist(b.id); });
+    card.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('a, button')) return;
+      openArtist(b.id);
+    });
 
     if (artistBundles(state).length > 1) {
       var del = document.createElement('button');
