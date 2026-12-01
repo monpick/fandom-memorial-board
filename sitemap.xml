@@ -3,12 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://monpick.github.io/fandom-memorial-board/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://monpick.github.io/fandom-memorial-board/og-cover.png</image:loc>
-      <image:title>최애 기념관 — 생일·데뷔일 축하 보드</image:title>
+      <image:title>최애 기념관 — 여러 아티스트 생일·데뷔 기념일 캘린더와 팬 축하 보드</image:title>
     </image:image>
   </url>
 </urlset>
